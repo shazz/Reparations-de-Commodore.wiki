@@ -1,8 +1,19 @@
-Welcome to the Repairing-a-C64 wiki!
+Bienvenue !
 
-## Resources
+Sur ce Wiki, vous trouverez une bonne partie des informations liées à notre activité de réparation de Commodore (64, 64C et 128).
 
-* [The Pictorial C64 Fault Guide](http://derbian.webs.com/c64diag/)
-* [http://blog.worldofjani.com/?p=164](http://blog.worldofjani.com/?p=164)
+## Sommaire
 
-## 
+[Suivi des réparations](https://github.com/shazz/Repairing-a-C64/wiki/Suivi-des-r%C3%A9parations)
+
+Machines:
+
+* [P5542359](https://github.com/shazz/Repairing-a-C64/wiki/P5542359)
+
+Composants:
+
+* [ROM BASIC](https://github.com/shazz/Repairing-a-C64/wiki/RomBasic)
+
+[Ressources](https://github.com/shazz/Repairing-a-C64/wiki/Ressources)
+
+
