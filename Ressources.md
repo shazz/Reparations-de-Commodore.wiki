@@ -2,3 +2,7 @@
 
 * [The Pictorial C64 Fault Guide](http://derbian.webs.com/c64diag/)
 * [http://blog.worldofjani.com/?p=164](http://blog.worldofjani.com/?p=164)
+* [Ray Carlsen's](http://personalpages.tds.net/~rcarlsen/cbm/c64/) Commodore pages:
+  * [C64 CHIPS and COMMON SYMPTOM](http://personalpages.tds.net/~rcarlsen/cbm/c64/c64-ic.txt)
+  * [C64 BLANK SCREEN ](http://personalpages.tds.net/~rcarlsen/cbm/c64/c64blank.txt)
+  * [C64C - CHIPS vs COMMON SYMPTOMS ](http://personalpages.tds.net/~rcarlsen/cbm/c64/c64c-ic.txt)
