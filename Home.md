@@ -16,8 +16,8 @@ Pour nous contacter, merci d'utiliser les [Issues](https://github.com/shazz/Repa
 
 * [P5542359](https://github.com/shazz/Repairing-a-C64/wiki/P5542359)
 
-![Commodore external view <](https://media.githubusercontent.com/media/shazz/Reparations-de-Commodore/master/photos/P5542359_CM250425/IMG_1586.JPG)
-![Commodore SN >](https://media.githubusercontent.com/media/shazz/Reparations-de-Commodore/master/photos/P5542359_CM250425/IMG_1587.JPG)
+![Commodore external view](https://media.githubusercontent.com/media/shazz/Reparations-de-Commodore/master/photos/P5542359_CM250425/IMG_1586.JPG)
+![Commodore SN](https://media.githubusercontent.com/media/shazz/Reparations-de-Commodore/master/photos/P5542359_CM250425/IMG_1587.JPG)
 
 ## Composants:
 
