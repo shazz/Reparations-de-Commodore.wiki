@@ -18,4 +18,6 @@ Composants:
 
 [Ressources](https://github.com/shazz/Repairing-a-C64/wiki/Ressources)
 
-
+Pictures:
+* ![Commodore external view ](https://github.com/shazz/Reparations-de-Commodore/tree/master/P5542359_CM250425/ IMG_1586.JPG)
+* ![Commodore external view ](https://github.com/shazz/Reparations-de-Commodore/tree/master/P5542359_CM250425/  IMG_1587.JPG)
