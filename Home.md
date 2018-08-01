@@ -6,14 +6,14 @@ Pour nous contacter, merci d'utiliser les [Issues](https://github.com/shazz/Repa
 
 ## Sommaire
 
-#### [Suivi des réparations](https://github.com/shazz/Repairing-a-C64/wiki/Suivi-des-r%C3%A9parations)
+#### [Suivi des réparations](https://github.com/shazz/Reparations-de-Commodore/wiki/Suivi-des-r%C3%A9parations)
 
-#### [Ressources](https://github.com/shazz/Repairing-a-C64/wiki/Ressources)
+#### [Ressources](https://github.com/shazz/Reparations-de-Commodore/wiki/Ressources)
 
 #### Machines 
 
 * C64 Long Boards
-  * [P5542359](https://github.com/shazz/Repairing-a-C64/wiki/P5542359)
+  * [P5542359](https://github.com/shazz/Reparations-de-Commodore/wiki/P5542359)
   * [P01942426](https://github.com/shazz/Reparations-de-Commodore/wiki/P01942426)
   * [P01017053](https://github.com/shazz/Reparations-de-Commodore/wiki/P01017053)
   * [P00436072](https://github.com/shazz/Reparations-de-Commodore/wiki/P00436072)
@@ -26,4 +26,4 @@ Pour nous contacter, merci d'utiliser les [Issues](https://github.com/shazz/Repa
   * []()
 
 #### Composants:
-  * [ROM BASIC](https://github.com/shazz/Repairing-a-C64/wiki/RomBasic)
+  * [ROM BASIC](https://github.com/shazz/Reparations-de-Commodore/wiki/RomBasic)
