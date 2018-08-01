@@ -32,3 +32,7 @@ Pour nous contacter, merci d'utiliser les [Issues](https://github.com/shazz/Repa
 
 #### Composants:
   * [ROM BASIC](https://github.com/shazz/Reparations-de-Commodore/wiki/RomBasic)
+  * [ROM Kernal]()
+  * [ROM Character]()
+  * []()
+  * []()
