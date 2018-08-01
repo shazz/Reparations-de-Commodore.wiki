@@ -16,17 +16,6 @@ Pour nous contacter, merci d'utiliser les [Issues](https://github.com/shazz/Repa
 
 * [P5542359](https://github.com/shazz/Repairing-a-C64/wiki/P5542359)
 
-![Commodore external view](https://media.githubusercontent.com/media/shazz/Reparations-de-Commodore/master/photos/P5542359_CM250425/IMG_1586.JPG)
-![Commodore SN](https://media.githubusercontent.com/media/shazz/Reparations-de-Commodore/master/photos/P5542359_CM250425/IMG_1587.JPG)
-
 ### Composants:
 
 * [ROM BASIC](https://github.com/shazz/Repairing-a-C64/wiki/RomBasic)
-
-![Commodore internal view ](https://media.githubusercontent.com/media/shazz/Reparations-de-Commodore/master/photos/P5542359_CM250425/IMG_1596.JPG)
-![Commodore internal view left](https://media.githubusercontent.com/media/shazz/Reparations-de-Commodore/master/photos/P5542359_CM250425/IMG_1589.JPG)
-![Commodore internal view center](https://media.githubusercontent.com/media/shazz/Reparations-de-Commodore/master/photos/P5542359_CM250425/IMG_1590.JPG)
-
-## Screen issue:
-
-![Screen](https://media.githubusercontent.com/media/shazz/Reparations-de-Commodore/master/photos/P5542359_CM250425/IMG_1592.JPG)
