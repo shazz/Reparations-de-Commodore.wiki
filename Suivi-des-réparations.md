@@ -15,6 +15,7 @@ Constat, le C64 démarre bien, seul problème, des bugs d'affichage:
 
 ## 25/07/2018
 
+Nous travaillong toujours sur le [P5542359](https://github.com/shazz/Repairing-a-C64/wiki/P5542359), qui d'ailleurs a maintenant un surnom !
 En regardant de précédents échanges avec Ray, la liste des coupables potentiels (voir http://personalpages.tds.net/~rcarlsen/cbm/c64/c64-ic.txt):
 
 * la Color RAM (U6)
