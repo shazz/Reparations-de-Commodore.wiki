@@ -1,6 +1,6 @@
-[Sommaire](https://github.com/shazz/Repairing-a-C64/wiki)
+[Sommaire](https://github.com/shazz/Reparations-de-Commodore/wiki)
 
-[Suivi des réparations](https://github.com/shazz/Repairing-a-C64/wiki/Suivi-des-r%C3%A9parations)
+[Suivi des réparations](https://github.com/shazz/Reparations-de-Commodore/wiki/Suivi-des-r%C3%A9parations)
 
 Machines:
 
@@ -15,7 +15,7 @@ Machines:
 
 Composants:
 
-* [ROM BASIC](https://github.com/shazz/Repairing-a-C64/wiki/RomBasic)
+* [ROM BASIC](https://github.com/shazz/Reparations-de-Commodore/wiki/RomBasic)
 
-[Ressources](https://github.com/shazz/Repairing-a-C64/wiki/Ressources)
+[Ressources](https://github.com/shazz/Reparations-de-Commodore/wiki/Ressources)
 
