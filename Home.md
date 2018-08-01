@@ -12,7 +12,7 @@ Pour nous contacter, merci d'utiliser les [Issues](https://github.com/shazz/Repa
 
 #### Machines 
 
-* C64 Long Boards
+* C64 (Long Boards)
   * [P5542359](https://github.com/shazz/Reparations-de-Commodore/wiki/P5542359)
   * [P01942426](https://github.com/shazz/Reparations-de-Commodore/wiki/P01942426)
   * [P01017053](https://github.com/shazz/Reparations-de-Commodore/wiki/P01017053)
@@ -22,7 +22,12 @@ Pour nous contacter, merci d'utiliser les [Issues](https://github.com/shazz/Repa
   * [P5163752](https://github.com/shazz/Reparations-de-Commodore/wiki/P5163752)
   * [P5207404](https://github.com/shazz/Reparations-de-Commodore/wiki/P5207404)
 
-* C64 Short Boards
+* C64C (Short Boards)
+  * [CA1445366 C]()
+  * [CA1644140 C]()
+  * [CA1523056]()
+
+* C128
   * []()
 
 #### Composants:
