@@ -33,7 +33,6 @@
 |CHARACTER ROM|U5|MOS 901225-01|?|?|?|
 |KERNAL ROM|U4|MOS 901227-03|?|?|?|
 |[ROM BASIC](https://github.com/shazz/Repairing-a-C64/wiki/RomBasic)|U3|MOS 901226-01|?|?|?|
-|BASIC ROM|U3|MOS 901226-01|?|?|?|
 
 ### Puces spécifiques C64
 
@@ -42,7 +41,6 @@
 |PLA|U17|906114-01|?|?|?|
 |SID|U18|MOS 6581 R3|?|?|?|
 |MPU|U7|MOS 6510|?|?|?|
-|BASIC ROM|U3|MOS 901226-01|?|?|?|
 |CIA 1|U1|MOS 6526|?|?|?|
 |CIA 2|U2|MOS 6526|?|?|?|
 |VIC|U19|6567 R?|?|?|?|
