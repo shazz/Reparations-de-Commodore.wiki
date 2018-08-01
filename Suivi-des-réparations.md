@@ -22,7 +22,7 @@ En regardant de précédents échanges avec Ray, la liste des coupables potentie
 * une RAM 8K (U9 - U12, U21 - U24)
 * le PLA (U17, mais déja testé et OK)
 * CD4066 (U16)
-* 74LS74 LOGIC, DIVIDER (U29)
+* 74LS74 LOGIC, DIVIDER (U29) (mais pas vraiment le même symptôme: http://www.breadbox64.com/c64-repair-logs/commodore64/assy-250407-rev-b-3/)
 
 Nous avons donc avec [@imperatrice](https://github.com/imperatrice) papporté le C64 au makerspace local pour pouvoir désouder/resouder quelques puces et voir si le coupable est trouvé... ou non.
 
