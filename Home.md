@@ -6,9 +6,11 @@ Pour nous contacter, merci d'utiliser les [Issues](https://github.com/shazz/Repa
 
 ## Sommaire
 
-* [Suivi des réparations](https://github.com/shazz/Repairing-a-C64/wiki/Suivi-des-r%C3%A9parations)
+#### [Suivi des réparations](https://github.com/shazz/Repairing-a-C64/wiki/Suivi-des-r%C3%A9parations)
 
-* [Ressources](https://github.com/shazz/Repairing-a-C64/wiki/Ressources)
+#### [Ressources](https://github.com/shazz/Repairing-a-C64/wiki/Ressources)
+
+#### Machines 
 
 * C64 Long Boards
   * [P5542359](https://github.com/shazz/Repairing-a-C64/wiki/P5542359)
@@ -23,6 +25,5 @@ Pour nous contacter, merci d'utiliser les [Issues](https://github.com/shazz/Repa
 * C64 Short Boards
   * []()
 
-
-* Composants:
+#### Composants:
   * [ROM BASIC](https://github.com/shazz/Repairing-a-C64/wiki/RomBasic)
