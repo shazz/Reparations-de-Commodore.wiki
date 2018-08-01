@@ -10,8 +10,6 @@ Pour nous contacter, merci d'utiliser les [Issues](https://github.com/shazz/Repa
 
 ### [Ressources](https://github.com/shazz/Repairing-a-C64/wiki/Ressources)
 
-### [Videos](https://github.com/shazz/Reparations-de-Commodore/tree/master/videos/P5542359_CM250425)
-
 ### Machines:
 
 #### C64 Long Boards
