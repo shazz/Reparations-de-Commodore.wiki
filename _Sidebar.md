@@ -17,5 +17,9 @@ Composants:
 
 * [ROM BASIC](https://github.com/shazz/Reparations-de-Commodore/wiki/RomBasic)
 
-[Ressources](https://github.com/shazz/Reparations-de-Commodore/wiki/Ressources)
+Ressources
+
+* [Cartouche de diagnostique 781220](https://github.com/shazz/Reparations-de-Commodore/wiki/Carte-de-diagnostique-781220)
+* [Liens](https://github.com/shazz/Reparations-de-Commodore/wiki/Ressources)
+
 
