@@ -25,10 +25,23 @@ When this RAM IC is replaced, a Flash Code Sequence for the next RAM IC will be 
 The Dead Test Diagnostic will execute the Power-Up RAM Test with all Major ICs removed from the PCB with the exception of
 the MPU , PLA and VIC Chip, thus allowing all Socketed ICs to be removed eliminating them as the Possible Defective Component.
 
-If the Dead Test executes a Flash Code Sequence and RAM replacement or Socketed IC Removal does not correct the problem, use a scope to verify the defective Data Line. Once this is accomplishedr it may be necessary to begin clipping IC pins associated with the Data Line.
+If the Dead Test executes a Flash Code Sequence and RAM replacement or Socketed IC Removal **does not correct the problem**, use a **scope to verify the defective Data Line**. Once this is accomplished it may be necessary to begin clipping IC pins associated with the Data Line.
 
 1. Clip the pin as close to the PCB as possible and lift the pin away from the PCB
 2. ReTest System with the Dead Test
-3. If result is the same, Resolder the pin and continue to the next Associated IC
+3. If result is the same, resolder the pin and continue to the next Associated IC
 4. Continue with these steps until the Dead Test executes properly
-5. If the Dead Test operates properly, Replace the IC associated with the clipped pin and ReTest
+5. If the Dead Test operates properly, Replace the IC associated with the clipped pin and retest
+
+### Test de la page RAM zéro
+
+### Test de la page RAM de la pile
+
+### Test de la RAM graphique
+
+### Test de la RAM couleur
+
+### Test de la RAM
+
+### Test du son
+
