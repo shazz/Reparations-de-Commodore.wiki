@@ -39,7 +39,7 @@
 |Chip|Emplacement|Type|Version|Socket|Etat Diag|
 |---|---|---|---|---|---|
 |PLA|U17|906114-01|?|?|?|
-|SID|U18|MOS 6581 R3|?|?|?|
+|SID|U18|MOS 6581|?|?|?|
 |MPU|U7|MOS 6510|?|?|?|
 |CIA 1|U1|MOS 6526|?|?|?|
 |CIA 2|U2|MOS 6526|?|?|?|
@@ -73,3 +73,10 @@ MASTER OSC|U31|8701|?|?|?|
 
 ### Photos
 
+#### Problèmes
+
+
+#### Carte Mère
+
+
+#### Boitier
