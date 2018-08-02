@@ -8,7 +8,7 @@ Pour nous contacter, merci d'utiliser les [Issues](https://github.com/shazz/Repa
 
 #### [Suivi des réparations](https://github.com/shazz/Reparations-de-Commodore/wiki/Suivi-des-r%C3%A9parations)
 
-#### Ressouces
+#### Ressources
 
 * [Cartouche de diagnostique 781220](https://github.com/shazz/Reparations-de-Commodore/wiki/Carte-de-diagnostique-781220)
 * [Liens](https://github.com/shazz/Reparations-de-Commodore/wiki/Ressources)
