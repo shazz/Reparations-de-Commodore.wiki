@@ -10,7 +10,7 @@ Pour nous contacter, merci d'utiliser les [Issues](https://github.com/shazz/Repa
 
 #### Ressouces
 
-* [Cartouche de diagnostique 781220](https://github.com/shazz/Reparations-de-Commodore/wiki/Carte-de-diagnostique-781220)b
+* [Cartouche de diagnostique 781220](https://github.com/shazz/Reparations-de-Commodore/wiki/Carte-de-diagnostique-781220)
 * [Liens](https://github.com/shazz/Reparations-de-Commodore/wiki/Ressources)
 
 #### Machines 
