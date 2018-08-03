@@ -4,7 +4,7 @@ TODO: A traduire !
 
 Si une erreur liée à la mémoire est détectée lors du test au lancement de la cartouche (20 secondes), l'écran se mettra à flasher (noir et blanc) avec une pause entre chaque série. Le nombre de flash indique quelle puce est non fonctionnelle.
 
-Le tableau ci-dessous indique pour la [révisions de la carte mère](https://github.com/shazz/Reparations-de-Commodore/wiki/Cartes-M%C3%A8res-du-C64), quelle puce est défectueuse pour quel nombre de flash.
+Le tableau ci-dessous indique pour la [révision de la carte mère](https://github.com/shazz/Reparations-de-Commodore/wiki/Cartes-M%C3%A8res-du-C64), quelle puce est défectueuse pour quel nombre de flash.
 
 |Flash|C64 Rev A/B|C64 Rev B-3|C64 Rev E|C128|C128D|Bit de données|
 |---|---|---|---|---|---|---|
