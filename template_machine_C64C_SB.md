@@ -2,8 +2,8 @@
 
 ## Descriptif
 
-* Carte mère: 
-* Révision: 
+* Carte mère:
+* Révision:
 * Type: C64C / carte courte
 * Année: 
 * Pays: USA/NTSC
@@ -18,10 +18,10 @@
 
 ### Infos
 
-* Sockets: 
-* Etat du clavier: 
+* Sockets:
+* Etat du clavier:  
 * Etat du boitier: 
-* [Photos](https://github.com/shazz/Reparations-de-Commodore/wiki/CAxxxxx#photos)
+* [Photos](#photos)
 
 ## Listing des puces
 
@@ -36,13 +36,12 @@
 
 |Chip|Emplacement|Type|Version|Socket|Etat Diag|
 |---|---|---|---|---|---|
-|PLA|U17|906114-01|?|?|?|
-|SID|U18|MOS 6581|?|?|?|
-|MPU|U7|MOS 6510|?|?|?|
+|PLA|U8|251715-01||?|?|
+|SID|U9|MOS 8580|?|?|?|
+|MPU|U6|MOS 8500|?|?|?|
 |CIA 1|U1|MOS 6526|?|?|?|
 |CIA 2|U2|MOS 6526|?|?|?|
-|VIC|U19|6567 R?|?|?|?|
-
+|VIC|U7|8562 R?|?|?|?|
 
 ### RAM 32KB
 
@@ -50,7 +49,6 @@
 |---|---|---|---|---|
 |U9|?|?|?|?|
 |U10|?|?|?|?|
-
 
 ### Autres SRAM
 
@@ -62,7 +60,7 @@
 
 |Chip|Emplacement|Type|Version|Socket|Etat Diag|
 |---|---|---|---|---|---|
-MASTER OSC|U31|8701|?|?|?|
+MASTER OSC|U20|8701|?|?|?|
 
 ### Photos
 
