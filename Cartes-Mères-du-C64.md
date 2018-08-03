@@ -1,3 +1,5 @@
+TODO: à traduire...
+
 ### Révisions
 
 | PCB | Number | Schematics | Revisions | Note |
