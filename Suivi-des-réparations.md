@@ -26,5 +26,8 @@ En regardant de précédents échanges avec Ray, la liste des coupables potentie
 
 Nous avons donc avec [@imperatrice](https://github.com/imperatrice) papporté le C64 au makerspace local pour pouvoir désouder/resouder quelques puces et voir si le coupable est trouvé... ou non.
 
-Pour commencer nous avons désouder, socketiser et remplacer la Color RAM. Résultat: pas mieux.
-Ensuite nous avons désouder, socketiser et remplacer le CD4066. Résultat: pas mieux.
+Nous avons donc:
+
+- enlever la plaque de masse sous la carte mère et ce n'est déjà pas une mince affaire
+- désouder, socketiser et remplacer la Color RAM. Résultat: pas mieux.
+- désouder, socketiser et remplacer le CD4066. Résultat: pas mieux.
