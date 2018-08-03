@@ -10,6 +10,7 @@ Pour nous contacter, merci d'utiliser les [Issues](https://github.com/shazz/Repa
 
 #### Ressources
 
+* [Guide de diagnostique pour le C64](https://github.com/shazz/Reparations-de-Commodore/wiki/Guide-de-diagnostic)
 * [Cartouche de diagnostique 781220](https://github.com/shazz/Reparations-de-Commodore/wiki/Carte-de-diagnostique-781220)
 * [Liens](https://github.com/shazz/Reparations-de-Commodore/wiki/Ressources)
 
