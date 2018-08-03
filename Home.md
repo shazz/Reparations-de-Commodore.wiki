@@ -13,6 +13,7 @@ Pour nous contacter, merci d'utiliser les [Issues](https://github.com/shazz/Repa
 * [Guide de diagnostique pour le C64](https://github.com/shazz/Reparations-de-Commodore/wiki/Guide-de-diagnostic)
 * [Cartouche de diagnostique 781220](https://github.com/shazz/Reparations-de-Commodore/wiki/Carte-de-diagnostique-781220)
 * [Révisions des cartes mères du C64](https://github.com/shazz/Reparations-de-Commodore/wiki/Cartes-M%C3%A8res-du-C64)
+* [Organisation des cartes mères](https://github.com/shazz/Reparations-de-Commodore/wiki/Organisation-des-cartes-m%C3%A8res-des-C64-et-C64C)
 * [Liens](https://github.com/shazz/Reparations-de-Commodore/wiki/Ressources)
 
 #### Machines 
