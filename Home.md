@@ -1,6 +1,6 @@
 Bienvenue !
 
-Sur ce Wiki, vous trouverez une bonne partie des informations liées à notre activité de réparation de Commodore (64, 64C et 128).
+Sur ce Wiki, vous trouverez une bonne partie des informations liées à notre activité de réparation de Commodore (64, 64C et 128 et lecteurs de disquettes 1541).
 
 Pour nous contacter, merci d'utiliser les [Issues](https://github.com/shazz/Reparations-de-Commodore/issues) Github !
 
