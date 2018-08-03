@@ -19,7 +19,7 @@ Pour nous contacter, merci d'utiliser les [Issues](https://github.com/shazz/Repa
 #### Machines 
 
 * C64 (Long Boards)
-  * [P5542359](https://github.com/shazz/Reparations-de-Commodore/wiki/P5542359)
+  * [P5542359 (@Winky)](https://github.com/shazz/Reparations-de-Commodore/wiki/P5542359)
   * [P01942426](https://github.com/shazz/Reparations-de-Commodore/wiki/P01942426)
   * [P01017053](https://github.com/shazz/Reparations-de-Commodore/wiki/P01017053)
   * [P00436072](https://github.com/shazz/Reparations-de-Commodore/wiki/P00436072)
