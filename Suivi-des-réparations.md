@@ -3,9 +3,9 @@
 ## 21/7/2018
 
 Après des mois sans toucher à un Commodore, il était temps de s'y remettre. Avec [@imperatrice](https://github.com/imperatrice), nous avons repris le chantier. 
-[@imperatrice](https://github.com/imperatrice) ayant adopté [P5542359](https://github.com/shazz/Repairing-a-C64/wiki/P5542359) (aussi connu sous le nom de @), il était logique de recommencer par celui-ci.
+[@imperatrice](https://github.com/imperatrice) ayant adopté [P5542359](https://github.com/shazz/Repairing-a-C64/wiki/P5542359) (aussi connu sous le nom de @Winky), il était logique de recommencer par celui-ci.
 
-Après avoir montré à [@imperatrice](https://github.com/imperatrice) la carte de piggyback et en gros comment ca marche un C64 (sortie NTSC, joystick, alimentation, lecteur de disquette, clavier), nous avons rebranché [P5542359](https://github.com/shazz/Repairing-a-C64/wiki/P5542359).
+Après avoir montré à [@imperatrice](https://github.com/imperatrice) la carte de piggyback et en gros comment ça marche un C64 (sortie NTSC, joystick, alimentation, lecteur de disquette, clavier), nous avons rebranché [P5542359](https://github.com/shazz/Repairing-a-C64/wiki/P5542359).
 
 Constat, le C64 démarre bien, seul problème, des bugs d'affichage:
 
