@@ -30,7 +30,7 @@
 |Chip|Emplacement|Type|Version|Socket|Etat Diag|
 |---|---|---|---|---|---|
 |CHARACTER ROM|U5|MOS 901225-01|?|?|?|
-|KERNAL and BASIC ROM|U4|MOS 901227-03|?|?|?|
+|KERNAL and BASIC ROM|U4|MOS 251913-01|?|?|?|
 
 ### Puces spécifiques C64
 
