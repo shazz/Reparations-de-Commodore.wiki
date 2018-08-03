@@ -2,10 +2,9 @@ TODO: A traduire !
 
 ### Tests des puces RAM 8K
 
-If a RAM Error id Detected the screen will begin flashing in a series of flash codes with a pause
-between each series.
+Si une erreur liée à la mémoire est détectée lors du test au lancement de la cartouche (20 secondes), l'écran se mettra à flasher (noir et blanc) avec une pause entre chaque série. Le nombre de flash indique quelle puce est non fonctionnelle.
 
-Defective RAM ICs are indicated by the Number of Flash Codes in the series and may be interpreted
+Le tableau ci-dessous indique pour la version de la carte mère, quelle puce est défectueuse pour quel nombre de flash.
 
 |Flash|C64 Rev A/B|C64 Rev B-3|C64 Rev E|C128|C128D|Bit de données|
 |---|---|---|---|---|---|---|
@@ -18,12 +17,9 @@ Defective RAM ICs are indicated by the Number of Flash Codes in the series and m
 |7|U9|U10|U10|U39/U47|U38/U40|1|
 |8|U21|U10|U10|U38/U46|U38/U40|0|
 
-If more than one RAM IC is defective, the Dead Test will execute the Flash Code Sequence for the first RAM detected.
+Si plus d'une puce est défectueuse, le test exécutera la séquence pour la 1er problème détecté. Une fois la puce remplacée, la séquence sera celle de la prochaine puce défectueuse. Et cela continuera jusqu'à temps que toutes les puces défectueuses soient remplacées.
 
-When this RAM IC is replaced, a Flash Code Sequence for the next RAM IC will be executed. This will continue until all Defective ICs have been replaced.
-
-The Dead Test Diagnostic will execute the Power-Up RAM Test with all Major ICs removed from the PCB with the exception of
-the MPU , PLA and VIC Chip, thus allowing all Socketed ICs to be removed eliminating them as the Possible Defective Component.
+Ce test initial fonctionne même si la majorité des puces sont enlevées de la carte mère à l'exception du MPU, PLA et VIC. Ceci permet d’éliminer ces puces non obligatoires comme sources du problème.
 
 If the Dead Test executes a Flash Code Sequence and RAM replacement or Socketed IC Removal **does not correct the problem**, use a **scope to verify the defective Data Line**. Once this is accomplished it may be necessary to begin clipping IC pins associated with the Data Line.
 
