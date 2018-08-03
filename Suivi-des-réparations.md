@@ -31,5 +31,6 @@ Nous avons donc:
 - enlever la plaque de masse sous la carte mère et ce n'est déjà pas une mince affaire
 - désouder, socketiser et remplacer la Color RAM. Résultat: pas mieux.
 - désouder, socketiser et remplacer le CD4066. Résultat: pas mieux.
+- nous avons également enlevé le SID responsable de généré le son dans l'idée qu'il pourrait faire interférence. Résulat: pas mieux.
 
 Après avoir porté un regard plus attentif à la carte électronique, nous nous sommes rendus compte que @Winky avait subi plusieurs modifications dans sa (ses?) vie(s) entiérieure(s). C'est pourquoi nous avons regardé au niveau des résistances/capas/diodes si aucun changement majeurs n'avais été fait. Résultat: rien de concluant pour le moment.
