@@ -24,7 +24,7 @@ En regardant de précédents échanges avec Ray, la liste des coupables potentie
 * CD4066 (U16)
 * 74LS74 LOGIC, DIVIDER (U29) (mais pas vraiment le même symptôme: http://www.breadbox64.com/c64-repair-logs/commodore64/assy-250407-rev-b-3/)
 
-Nous avons donc avec [@imperatrice](https://github.com/imperatrice) papporté le C64 au makerspace local pour pouvoir désouder/resouder quelques puces et voir si le coupable est trouvé... ou non.
+Nous avons donc avec [@imperatrice](https://github.com/imperatrice) apporté le C64 au makerspace local pour pouvoir désouder/resouder quelques puces et voir si le coupable est trouvé... ou non.
 
 Nous avons donc:
 
