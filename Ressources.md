@@ -8,3 +8,4 @@
   * [C64C - CHIPS vs COMMON SYMPTOMS ](http://personalpages.tds.net/~rcarlsen/cbm/c64/c64c-ic.txt)
  * [Diagrammes électroniques](http://www.zimmers.net/anonftp/pub/cbm/schematics/computers/c64/index.html)
 * [Details des versions de cartes mères](https://www.c64-wiki.com/wiki/Motherboard)
+* [Layout des cartes mères](http://www.thepyro.com/blog/commodore-64-64c-board-identification/)
