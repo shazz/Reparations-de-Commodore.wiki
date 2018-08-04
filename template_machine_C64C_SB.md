@@ -2,7 +2,8 @@
 
 ## Descriptif
 
-* Carte mère:
+* Carte mère: 250469
+* Schéma électronique: 252312
 * Révision:
 * Type: C64C / carte courte
 * Année: 
@@ -36,12 +37,13 @@
 
 |Chip|Emplacement|Type|Version|Socket|Etat Diag|
 |---|---|---|---|---|---|
-|PLA|U8|251715-01||?|?|
+|SuperPLA|U8|251715-01||?|?|
 |SID|U9|MOS 8580|?|?|?|
 |MPU|U6|MOS 8500|?|?|?|
 |CIA 1|U1|MOS 6526|?|?|?|
 |CIA 2|U2|MOS 6526|?|?|?|
 |VIC|U7|8562 R?|?|?|?|
+|Memory Ctrl|U8|?|?|?|?|
 
 ### RAM 32KB
 
@@ -49,12 +51,6 @@
 |---|---|---|---|---|
 |U9|?|?|?|?|
 |U10|?|?|?|?|
-
-### Autres SRAM
-
-|Chip|Emplacement|Type|Version|Socket|Etat Diag|
-|---|---|---|---|---|---|
-|Color RAM|U6|2114|?|?|?|
 
 ### Divers
 
