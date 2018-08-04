@@ -31,6 +31,12 @@ Nous avons donc:
 - enlever la plaque de masse sous la carte mère et ce n'est déjà pas une mince affaire
 - désouder, socketiser et remplacer la Color RAM. Résultat: pas mieux.
 - désouder, socketiser et remplacer le CD4066. Résultat: pas mieux.
-- nous avons également enlevé le SID responsable de généré le son dans l'idée qu'il pourrait faire interférence. Résulat: pas mieux.
 
-Après avoir porté un regard plus attentif à la carte électronique, nous nous sommes rendus compte que @Winky avait subi plusieurs modifications dans sa (ses?) vie(s) entiérieure(s). C'est pourquoi nous avons regardé au niveau des résistances/capas/diodes si aucun changement majeurs n'avais été fait. Résultat: rien de concluant pour le moment.
+![Resultat socket](https://github.com/shazz/Reparations-de-Commodore/blob/master/photos/P5542359_CM250425/IMG-3202.JPG)
+![Resultat soudure](https://github.com/shazz/Reparations-de-Commodore/blob/master/photos/P5542359_CM250425/IMG-3203.JPG)
+
+- nous avons également enlevé le SID responsable de généré le son dans l'idée qu'il pourrait faire interférence. Résulat: pas mieux.
+- après avoir porté un regard plus attentif à la carte électronique, nous nous sommes rendus compte que @Winky avait subi plusieurs modifications dans sa (ses?) vie(s) entiérieure(s). C'est pourquoi nous avons regardé au niveau des résistances/capas/diodes si aucun changement majeurs n'avais été fait. Résultat: rien de concluant pour le moment.
+- nous nous sommes finalement questionné sur l'aspect étrange du plan de masse (cf photo ci-dessous), sans conclusion pour le moment.
+
+![Resultat soudure](https://github.com/shazz/Reparations-de-Commodore/blob/master/photos/P5542359_CM250425/IMG-3204.JPG)
