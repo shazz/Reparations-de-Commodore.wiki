@@ -6,8 +6,9 @@ Si une erreur liée à la mémoire est détectée lors du test au lancement de l
 
 Le tableau ci-dessous indique pour la [révision de la carte mère](https://github.com/shazz/Reparations-de-Commodore/wiki/Cartes-M%C3%A8res-du-C64), quelle puce est défectueuse pour quel nombre de flash.
 
-|Flash|C64 Rev A/B|C64 Rev B-3 (2 RAM)|C64 Rev E (2 RAM)|C128|C128D|Bit de données|
-|---|---|---|---|---|---|---|
+|Flash|C64 Rev A/B|C64 Rev B-3|C64 Rev E (C64C)|C128|C128D|Bit de données|
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|**Nb RAMs**|**8**|**2**|**2**|**2**|**2**|**-**|
 |1|U12|U9|U11|U45/U53|U39/U41|7|
 |2|U24|U9|U11|U44/U52|U39/U41|6|
 |3|U11|U9|U11|U43/U51|U39/U41|5|
