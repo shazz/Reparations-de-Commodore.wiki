@@ -9,14 +9,14 @@ Le tableau ci-dessous indique pour la [révision de la carte mère](https://gith
 |Flash|C64 Rev A/B|C64 Rev B-3|C64 Rev E (C64C)|C128|C128D|Bit de données|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |**Nb RAMs**|**8**|**2**|**2**|**16**|**4**|**-**|
-|1|U12|U9|U11|U45/U53|U39/U41|7|
-|2|U24|U9|U11|U44/U52|U39/U41|6|
-|3|U11|U9|U11|U43/U51|U39/U41|5|
-|4|U23|U9|U11|U42/U50|U39/U41|4|
-|5|U10|U10|U10|U41/U49|U38/U40|3|
-|6|U22|U10|U10|U40/U48|U38/U40|2|
-|7|U9|U10|U10|U39/U47|U38/U40|1|
-|8|U21|U10|U10|U38/U46|U38/U40|0|
+|1|U12|U9|U11|U45 / U53|U39 / U41|7|
+|2|U24|U9|U11|U44 / U52|U39 / U41|6|
+|3|U11|U9|U11|U43 / U51|U39 / U41|5|
+|4|U23|U9|U11|U42 / U50|U39 / U41|4|
+|5|U10|U10|U10|U41 / U49|U38 / U40|3|
+|6|U22|U10|U10|U40 / U48|U38 / U40|2|
+|7|U9|U10|U10|U39 / U47|U38 / U40|1|
+|8|U21|U10|U10|U38 / U46|U38 / U40|0|
 
 Si plus d'une puce est défectueuse, le test exécutera la séquence pour la 1er problème détecté. Une fois la puce remplacée, la séquence sera celle de la prochaine puce défectueuse. Et cela continuera jusqu'à temps que toutes les puces défectueuses soient remplacées.
 
