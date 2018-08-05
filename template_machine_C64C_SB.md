@@ -29,14 +29,14 @@
 ### ROM
 
 |Chip|Emplacement|Type|Version|Socket|Etat Diag|
-|---|---|---|---|---|---|
+|:---:|:---:|:---:|:---:|:---:|:---:|
 |CHARACTER ROM|U5|MOS 901225-01|?|?|?|
 |KERNAL and BASIC ROM|U4|MOS 251913-01|?|?|?|
 
 ### Puces spécifiques C64
 
 |Chip|Emplacement|Type|Version|Socket|Etat Diag|
-|---|---|---|---|---|---|
+|:---:|:---:|:---:|:---:|:---:|:---:|
 |PLA|U8|251715-01|?|?|?|
 |SID|U9|MOS 8580|?|?|?|
 |MPU|U6|MOS 8500|?|?|?|
@@ -47,14 +47,14 @@
 ### RAM 32KB
 
 |Emplacement|Type|Version|Socket|Etat Diag|
-|---|---|---|---|---|
+|:---:|:---:|:---:|:---:|:---:|
 |U9|2464|?|?|?|
 |U10|2464|?|?|?|
 
 ### Divers
 
 |Chip|Emplacement|Type|Version|Socket|Etat Diag|
-|---|---|---|---|---|---|
+|:---:|:---:|:---:|:---:|:---:|:---:|
 MASTER OSC|U20|8701|?|?|?|
 
 ### Photos
