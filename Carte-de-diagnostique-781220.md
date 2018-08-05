@@ -1,6 +1,6 @@
 TODO: A traduire !
 
-### Tests des puces RAM 8K
+### Tests des puces RAM
 
 Si une erreur liée à la mémoire est détectée lors du test au lancement de la cartouche (20 secondes), l'écran se mettra à flasher (noir et blanc) avec une pause entre chaque série. Le nombre de flash indique quelle puce est non fonctionnelle.
 
