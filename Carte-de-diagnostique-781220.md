@@ -8,7 +8,7 @@ Le tableau ci-dessous indique pour la [révision de la carte mère](https://gith
 
 |Flash|C64 Rev A/B|C64 Rev B-3|C64 Rev E (C64C)|C128|C128D|Bit de données|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|**Nb RAMs**|**8**|**2**|**2**|**2**|**2**|**-**|
+|**Nb RAMs**|**8**|**2**|**2**|**16**|**4**|**-**|
 |1|U12|U9|U11|U45/U53|U39/U41|7|
 |2|U24|U9|U11|U44/U52|U39/U41|6|
 |3|U11|U9|U11|U43/U51|U39/U41|5|
