@@ -48,8 +48,8 @@
 
 |Emplacement|Type|Version|Socket|Etat Diag|
 |---|---|---|---|---|
-|U9|?|?|?|?|
-|U10|?|?|?|?|
+|U9|2464|?|?|?|
+|U10|2464|?|?|?|
 
 ### Divers
 
