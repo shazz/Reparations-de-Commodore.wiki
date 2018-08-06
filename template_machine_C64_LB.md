@@ -13,7 +13,15 @@
 
 ## Diagnostique
 
-* TODO
+|Diagnostique|Résultat|
+|---|---|
+|Cartouche de diagnostique|flashs sans fins (i.e. plusieurs RAMs non fonctionnelles)|
+|Tests température|RAMs U10 et U11 très chaudes|
+|Kickman/Jupiter Lander|?|
+|Test de continuité|?|
+|Analyseur logique|?|
+
+Notes:
 
 ## Détail
 
