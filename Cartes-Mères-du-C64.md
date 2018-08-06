@@ -3,7 +3,7 @@ TODO: à traduire...
 ### Révisions
 
 | PCB | Number | Schematics | Revisions | Note |
-|---|---|---|---|---|
+|:---:|:---:|:---:|:---:|:---:|
 | Original | 326298-01 | 326106 | Original, 1,2,3,4,5,6,A,B,C | 5-pin board (CN5-Video port has 5 pins). |
 | KU-14194HB | KU-14194HB | 251022 | Original,A,B,C | The KU-14194HB was the first C64 board with separate Y/C video signals. It is a PAL only board. |
 | A (CR) | 250407-04 | 251138 | Original,A,B,C, D | 8-pin board (CN5-Video port has 8 pins) |
