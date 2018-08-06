@@ -32,13 +32,78 @@ If the Dead Test executes a Flash Code Sequence and RAM replacement or Socketed 
 
 ### Test de la page RAM zéro
 
+Zero Page Memory resides at Locations $0000 - $00FF. Two of these locations, $0000 and $0001, are reserved for the MPU I/O Port, these two locations cannot be tested.
+
+The Zero Page Test writes data from the data table into locations $0003 - $00FF.
+
+This data is then read and compared to Stored Data.
+
+* IF DATA READ = DATA WRITTEN, ZERO PAGE RAM IS [OK]
+* IF DATA READ <> DATA WRITTEN, ZERO PAGE RAM IS [BAD]
+
+If a failure occurs during the Zero Page Test, any indicated RAM IC must be replaced.
+
+If this does not correct the problem, or if more than two RAM ICs are displayed defective, Refer to the RAM Sections of the appropriate Diagnostic and Troubleshooting Manuals.
+
 ### Test de la page RAM de la pile
+
+The Stack Page resides at Memory Locations $0100 - $01FF.
+
+The Stack Page Test writes data from the Data Table into each of these locations. The data is then read and compared to Stored Data.
+
+* IF DATA READ = DATA WRITTEN, STACK PAGE RAM IS [OK]
+* IF DATA READ <> DATA WRITTEN, STACK PAGE RAM IS [BAD]
+
+If a failure occurs during the Stack Page Test, any indicated RAM IC must be replaced.
+If this does not correct the problem, or if more than two RAM ICs are displayed defective, Refer to the RAM Sections of the appropriate Diagnostic and Troubleshooting Manuals.
 
 ### Test de la RAM graphique
 
+The Screen RAM resides at Memory Locations $0400 - $07FF.
+The Screen RAM Test writes data from the Data Table into each of these locations. After a short delay, to allow Refresh, the data is read and compared to the written data.
+
+* IF DATA READ = DATA WRITTENf SCREEN RAM IS [OK]
+* IF DATA READ <> DATA WRITTEN, SCREEN RAM IS [BAD]
+
+If a failure occurs during the Screen RAM Test, any indicated RAM IC must be replaced.
+
+If this does not correct the problem, or if more than two RAM ICs are displayed defective, Refer to the RAM Sections of the appropriate Diagnostic and Troubleshooting Manuals.
+
 ### Test de la RAM couleur
+
+The Color RAM resides at Memory Locations $D800 - $DC00.
+
+The C64 Color RAM uses the Lower Four (4) Bits to display any color, therefor a revised version of the Data Table is used for Color RAM Testing. This revised Data Table uses the same type of Data Patterns but only with the Lower Four (4) Bits.
+
+The Color RAM Test writes data from the Data Table into each of these locations. After a short delay, to allow Refresh, the data is read and compared to written data.
+
+* IF DATA READ = DATA WRITTEN, COLOR RAM IS [OK]
+* IF DATA READ <> DATA WRITTEN, COLOR RAM IS [BAD]
+
+If a failure occurs during the Color RAM Test, any indicated RAM IC must be replaced.
+If this does not correct the problem, or if more than two RAM ICs are displayed defective, Refer to the RAM Sections of the appropriate Diagnostic and Troubleshooting Manuals.
 
 ### Test de la RAM
 
+Because of the configuration of the Dead Test Diagnostic Cartridge only RAM Locations $0800 - $1000 can be tested.
+
+The RAM Test writes data from the Data Table into each of these locations.
+* As the data is written to these locations the Character Set is replaced and should slowly disappear from the screen.
+* After approximently 30 Seconds, when the RAM Test is complete, the Screen should Reappear.
+
+After a short delay to allow Refresh, the data is read and compared to the Data Table.
+
+* IP DATA READ = DATA WRITTEN, RAM IS [OK]
+* IP DATA READ <> DATA WRITTEN, RAM IS [BAD]
+
+If a failure occurs during the RAM Test, any indicated RAM IC must be replaced.
+
 ### Test du son
 
+When the RAM Test is complete and the Dead Test Screen is Redisplayed, the Sound Test is executed.
+
+The Sound Test is an Audible Test Only and no [OK] or [BAD] message will be displayed. The Sound Test should produce Three (3) Distinctive Voices at Three (3) Volume Levels followed by Three (3) Bursts of Noise.
+
+If any of the Voices, Volume Levels or Noise Bursts are missing, a Defective SID IC is normally indicated.
+
+If replacement of the SID IC does not correct the problem, troubleshooting of the Audio Output Circuitry is necessary.
