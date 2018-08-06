@@ -22,7 +22,7 @@
 * Sockets: 
 * Etat du clavier: 
 * Etat du boitier: 
-* [Photos](https://github.com/shazz/Reparations-de-Commodore/wiki/Pxxxxx#photos)
+* [Photos](#photos)
 
 ## Listing des puces
 
