@@ -11,9 +11,18 @@
 * Date d'achat: 
 * Etat général: 
 
-## Diagnostique
+## Diagnostic
 
-* TODO
+|Test|Résultat|
+|---|---|
+|BASIC|?|
+|Cartouche de diagnostic|?|
+|Tests température|?|
+|Kickman/Jupiter Lander|?|
+|Test de continuité|?|
+|Analyseur logique|?|
+
+Notes:
 
 ## Détail
 
