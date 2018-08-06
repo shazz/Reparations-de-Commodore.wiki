@@ -16,8 +16,8 @@
 |Test|Résultat|
 |---|---|
 |BASIC|?|
-|Cartouche de diagnostique|flashs sans fins (i.e. plusieurs RAMs non fonctionnelles)|
-|Tests température|RAMs U10 et U11 très chaudes|
+|Cartouche de diagnostique|?|
+|Tests température|?|
 |Kickman/Jupiter Lander|?|
 |Test de continuité|?|
 |Analyseur logique|?|
