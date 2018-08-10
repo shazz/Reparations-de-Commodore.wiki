@@ -29,9 +29,9 @@ Pour nous contacter, merci d'utiliser les [Issues](https://github.com/shazz/Repa
   * [P5207404](https://github.com/shazz/Reparations-de-Commodore/wiki/P5207404)
 
 * C64C (Short Boards)
-  * [CA1445366 C]()
-  * [CA1644140 C]()
-  * [CA1523056]()
+  * [CA1445366](https://github.com/shazz/Reparations-de-Commodore/wiki/CA1445366)
+  * [CA1644140](https://github.com/shazz/Reparations-de-Commodore/wiki/CA1644140)
+  * [CA1523056](https://github.com/shazz/Reparations-de-Commodore/wiki/CA1523056)
 
 * C128
   * []()
