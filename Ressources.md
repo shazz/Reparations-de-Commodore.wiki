@@ -15,7 +15,6 @@
 ## Blogs de réparation
 
 * http://www.nightfallcrew.com/13/02/2015/15-x-commodore-64-repair/
-* https://twitter.com/BadSector
-* http://retro64.altervista.org/blog/commodore-64-repair-a-quick-guide-on-the-steps-required-to-fix-it/
+https://twitter.com/search?f=tweets&q=%40badsector%20%40c64&src=typd* http://retro64.altervista.org/blog/commodore-64-repair-a-quick-guide-on-the-steps-required-to-fix-it/
 * https://www.thefuturewas8bit.com/index.php/64-repair
 * http://www.breadbox64.com/c64-repair-logs/
