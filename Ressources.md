@@ -10,3 +10,4 @@
 * [Details des versions de cartes mères](https://www.c64-wiki.com/wiki/Motherboard)
 * [Layout des cartes mères](http://www.thepyro.com/blog/commodore-64-64c-board-identification/)
 * [Failure cheat sheet](https://www.commodore.ca/commodore-manuals/commodore-64-128-hardware-failure-cheat-sheet/)
+* [Livres](http://mirror.thelifeofkenneth.com/sites/remotecpu.com/Commodore/Reference%20Material/Books/C64%20General%20Books/)
