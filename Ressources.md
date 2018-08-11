@@ -11,6 +11,7 @@
 * [Layout des cartes mères](http://www.thepyro.com/blog/commodore-64-64c-board-identification/)
 * [Failure cheat sheet](https://www.commodore.ca/commodore-manuals/commodore-64-128-hardware-failure-cheat-sheet/)
 * [Livres](http://mirror.thelifeofkenneth.com/sites/remotecpu.com/Commodore/Reference%20Material/Books/C64%20General%20Books/)
+* [C64 Fixer](https://portcommodore.com/dokuwiki/doku.php?id=larry:comp:commodore:commodore_64_fixer)
 
 ## Blogs de réparation
 
