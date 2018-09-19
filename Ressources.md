@@ -12,6 +12,7 @@
 * [Failure cheat sheet](https://www.commodore.ca/commodore-manuals/commodore-64-128-hardware-failure-cheat-sheet/)
 * [Livres](http://mirror.thelifeofkenneth.com/sites/remotecpu.com/Commodore/Reference%20Material/Books/C64%20General%20Books/)
 * [C64 Fixer](https://portcommodore.com/dokuwiki/doku.php?id=larry:comp:commodore:commodore_64_fixer)
+* [Détail des RAMs](https://www.c64-wiki.com/wiki/RAM)
 
 ## Blogs de réparation
 
