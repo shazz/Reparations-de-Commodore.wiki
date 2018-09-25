@@ -12,7 +12,7 @@ Machines:
   * [P2298406](https://github.com/shazz/Reparations-de-Commodore/wiki/P2298406)
   * [CS00049194](https://github.com/shazz/Reparations-de-Commodore/wiki/CS00049194)
   * [P5163752](https://github.com/shazz/Reparations-de-Commodore/wiki/P5163752)
-  * [P5207404 @BigTrauma](https://github.com/shazz/Reparations-de-Commodore/wiki/P5207404)
+  * [P5207404](https://github.com/shazz/Reparations-de-Commodore/wiki/P5207404)
 
 * C64C (Short Boards)
   * [CA1445366 C](https://github.com/shazz/Reparations-de-Commodore/wiki/CA1445366)
