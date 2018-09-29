@@ -23,37 +23,39 @@
 
 ### BOM 8K
 
-Reference	 Value	 Footprint	 Datasheet
-C1	100n	OpenC64Cart:C_0805+THT	
-P2	CONN_01X02	OpenC64Cart:Pin_Header_Straight_1x02-NoSilkS	
-P3	CONN_01X02	OpenC64Cart:Pin_Header_Straight_1x02-NoSilkS	
-P1	CONN_01X03	OpenC64Cart:Pin_Header_Straight_1x03-NoSilkS	
-U2	27512	w_pth_circuits:dil_28-600_socket	
-SW1	RESET_SW	OpenC64Cart:PCB_PUSH	
-P4	CONN_01X03	OpenC64Cart:Pin_Header_Straight_1x03-NoSilkS	
-P5	CONN_01X03	OpenC64Cart:Pin_Header_Straight_1x03-NoSilkS	
-P6	CONN_01X03	OpenC64Cart:Pin_Header_Straight_1x03-NoSilkS	
+**Reference**|** Value**|** Footprint**|** Datasheet**
+:-----:|:-----:|:-----:|:-----:
+C1|100n|OpenC64Cart:C\_0805+THT| 
+P2|CONN\_01X02|OpenC64Cart:Pin\_Header\_Straight\_1x02-NoSilkS| 
+P3|CONN\_01X02|OpenC64Cart:Pin\_Header\_Straight\_1x02-NoSilkS| 
+P1|CONN\_01X03|OpenC64Cart:Pin\_Header\_Straight\_1x03-NoSilkS| 
+U2|27512|w\_pth\_circuits:dil\_28-600\_socket| 
+SW1|RESET\_SW|OpenC64Cart:PCB\_PUSH| 
+P4|CONN\_01X03|OpenC64Cart:Pin\_Header\_Straight\_1x03-NoSilkS| 
+P5|CONN\_01X03|OpenC64Cart:Pin\_Header\_Straight\_1x03-NoSilkS| 
+P6|CONN\_01X03|OpenC64Cart:Pin\_Header\_Straight\_1x03-NoSilkS| 
 
 ### BOM 16K
 
-Reference	 Value	 Footprint	 Datasheet
-C1	100n	OpenC64Cart16K:C_0805+THT	
-U2	27512	w_pth_circuits:dil_28-600_socket	
-SW1	RESET_SW	OpenC64Cart16K:PCB_PUSH	
-P1	CONN_01X03	OpenC64Cart16K:Pin_Header_Straight_1x03-NoSilkS	
-P2	CONN_01X03	OpenC64Cart16K:Pin_Header_Straight_1x03-NoSilkS	
-D1	1N4148	Diodes_THT:D_DO-35_SOD27_P7.62mm_Horizontal	
-D2	1N4148	Diodes_THT:D_DO-35_SOD27_P7.62mm_Horizontal	
-R1	10k	Resistors_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal	
+**Reference**|** Value**|** Footprint**|** Datasheet**
+:-----:|:-----:|:-----:|:-----:
+C1|100n|OpenC64Cart16K:C\_0805+THT| 
+U2|27512|w\_pth\_circuits:dil\_28-600\_socket| 
+SW1|RESET\_SW|OpenC64Cart16K:PCB\_PUSH| 
+P1|CONN\_01X03|OpenC64Cart16K:Pin\_Header\_Straight\_1x03-NoSilkS| 
+P2|CONN\_01X03|OpenC64Cart16K:Pin\_Header\_Straight\_1x03-NoSilkS| 
+D1|1N4148|Diodes\_THT:D\_DO-35\_SOD27\_P7.62mm\_Horizontal| 
+D2|1N4148|Diodes\_THT:D\_DO-35\_SOD27\_P7.62mm\_Horizontal| 
+R1|10k|Resistors\_THT:R\_Axial\_DIN0204\_L3.6mm\_D1.6mm\_P7.62mm\_Horizontal| 
 
 ### Programmation des EEPROMS
 
-Pour cela il vous faut le logiciel de "gravure" du TL866 II plus: [ngpro](http://www.xgecu.com/en/download.html)
+Pour cela il vous faut le logiciel de "gravure" du TL866 II plus: [xgpro](http://www.xgecu.com/en/download.html)
 
 #### Paramétrage
 
 - Winbond W27C512 @DIP28 
-- Fichier 1541diagcart.bin de 8192K ou 16384K exactement
+- Fichier 1541diagcart.bin de 8192K ou 16384K exactement dépendant du PCB 8 ou 16K
    - File Format: BINARY 
    - To Region: Default 
    - Load Mode: Normal 
