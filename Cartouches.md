@@ -74,6 +74,8 @@ Pour cela il vous faut le logiciel de "gravure" du TL866 II plus: [xgpro](http:/
 - Options: Pin detect, Erase Before, Verify After, Skip 0xFF, Check ID, Addr Range: ALL 
 - Just make sure you combine the rom 8 times for 64k if you are using a winbond 512. Or you could just fill in the rest. 
 
+![soft](https://github.com/shazz/Reparations-de-Commodore/raw/master/docs/soft.png)
+
 ### Jumpers
 
 **IMPORTANT: ALWAYS TURN YOUR C64 OFF BEFORE MOVING THE CONFIGURATION JUMPERS.**
