@@ -1,7 +1,14 @@
 ### Matériel
 
 * PCB [OpenC64Cart 8K](https://github.com/SukkoPera/OpenC64Cart)
+
+![8K](https://github.com/SukkoPera/OpenC64Cart/raw/master/doc/render-top.png)
+
 * PCB [OpenC64Cart 16K](https://github.com/SukkoPera/OpenC64Cart16K)
+
+![16K](https://github.com/SukkoPera/OpenC64Cart16K/raw/master/doc/render-top.png)
+
+
 * Programmeur d'EEPROM TL866 II Plus
 * Fer à souder, étain,...
 
@@ -11,6 +18,7 @@
 * Headers découpables (2pins et 3pins)
 * bouton reset 4pins
 * Condensateur 100nF (0805 SMD ou classique), optionnel, pour filtrage
+* Socket 28 pins
 
 ### Composants pour 16K
 
@@ -20,6 +28,7 @@
 * Condensateur 100nF (0805 SMD ou classique), optionnel, pour filtrage
 * 2 diodes
 * 1 resistance entre 5Kohms et 50Kohms
+* Socket 28 pins
 
 ### BOM 8K
 
@@ -64,3 +73,30 @@ Pour cela il vous faut le logiciel de "gravure" du TL866 II plus: [xgpro](http:/
    - Clear Buffer with default
 - Options: Pin detect, Erase Before, Verify After, Skip 0xFF, Check ID, Addr Range: ALL 
 - Just make sure you combine the rom 8 times for 64k if you are using a winbond 512. Or you could just fill in the rest. 
+
+### Jumpers
+
+**IMPORTANT: ALWAYS TURN YOUR C64 OFF BEFORE MOVING THE CONFIGURATION JUMPERS.**
+ 
+When flashing the contents, make sure that every file is exactly 8192 bytes long and just concatenate them. Then use the following table to set the jumper configuration for your image of choice:
+
+| ROM Image # | A13 | A14 | A15 |
+|-------------|-----|-----|-----|
+| 1           |  L  |  L  |  L  |
+| 2           |  H  |  L  |  L  |
+| 3           |  L  |  H  |  L  |
+| 4           |  H  |  H  |  L  |
+| 5           |  L  |  L  |  H  |
+| 6           |  H  |  L  |  H  |
+| 7           |  L  |  H  |  H  |
+| 8           |  H  |  H  |  H  |
+ 
+You will also need to configure the ROM and EXROM/GAME jumpers for the chosen image, according to the following table:
+
+| Mode        | ROM  | GAME  | EXROM | Notes |
+|-------------|------|-------|-------|-------|
+| ROML        |  LO  | Open  | Close | Most common setting
+| ROMH        |  HI  | Close | Close | Used for 16 KB cartridges, so does not apply here
+| Ultimax     |  HI  | Close | Open  | Originally used for cartridges for the Japanese MAX Machine, will work even if the kernal ROM is damaged |
+ 
+Note that with this cartridge GAME and EXROM must NEVER closed at the same time.
