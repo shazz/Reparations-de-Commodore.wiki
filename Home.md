@@ -16,6 +16,7 @@ Pour nous contacter, merci d'utiliser les [Issues](https://github.com/shazz/Repa
 * [Organisation des cartes mères](https://github.com/shazz/Reparations-de-Commodore/wiki/Organisation-des-cartes-m%C3%A8res-des-C64-et-C64C)
 * [Schémas électroniques](https://github.com/shazz/Reparations-de-Commodore/wiki/Schemas)
 * [Liens](https://github.com/shazz/Reparations-de-Commodore/wiki/Ressources)
+* [Création de cartouches de debug](https://github.com/shazz/Reparations-de-Commodore/wiki/Cartouches)
 
 #### Machines 
 
