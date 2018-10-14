@@ -80,7 +80,9 @@ Pour cela il vous faut le logiciel de "gravure" du TL866 II plus: [xgpro](http:/
 
 **IMPORTANT: ALWAYS TURN YOUR C64 OFF BEFORE MOVING THE CONFIGURATION JUMPERS.**
  
-When flashing the contents, make sure that every file is exactly 8192 bytes long and just concatenate them. Then use the following table to set the jumper configuration for your image of choice:
+#### Version 8k
+
+Chaque ROM doit faire *EXACTEMENT* 8192 octets. Pour flasher 8 ROMs d'un coup, utiliser HxD Hex Editor->Tools->Concatenate et concaténer 8 ROMs (bin). Ensuite, configurer les jumpers de cette façon:
 
 | ROM Image # | A13 | A14 | A15 |
 |-------------|-----|-----|-----|
@@ -93,7 +95,7 @@ When flashing the contents, make sure that every file is exactly 8192 bytes long
 | 7           |  L  |  H  |  H  |
 | 8           |  H  |  H  |  H  |
  
-You will also need to configure the ROM and EXROM/GAME jumpers for the chosen image, according to the following table:
+Ainsi que ROM et EXROM/GAME dépendant du type d'image:
 
 | Mode        | ROM  | GAME  | EXROM | Notes |
 |-------------|------|-------|-------|-------|
@@ -102,3 +104,17 @@ You will also need to configure the ROM and EXROM/GAME jumpers for the chosen im
 | Ultimax     |  HI  | Close | Open  | Originally used for cartridges for the Japanese MAX Machine, will work even if the kernal ROM is damaged |
  
 Note that with this cartridge GAME and EXROM must NEVER closed at the same time.
+
+#### Version 16K
+
+Chaque ROM doit faire *EXACTEMENT* 16384 octets. Pour flasher 4 ROMs d'un coup, utiliser HxD Hex Editor->Tools->Concatenate et concaténer 8 ROMs (bin). If your 16 KB ROM is split into two 8 KB files, concatenate them as well, with the "low" ROM before the "high" ROM.
+
+Ensuite, configurer les jumpers de cette façon:
+
+| ROM Image # | A14 | A15 |
+|-------------|-----|-----|
+| 1           |  L  |  L  |
+| 2           |  H  |  L  |
+| 3           |  L  |  H  |
+| 4           |  H  |  H  |
+
