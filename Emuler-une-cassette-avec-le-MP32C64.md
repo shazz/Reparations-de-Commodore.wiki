@@ -9,6 +9,12 @@
 - MP32C64
 - un cable stereo male-male avec jack 3"5 
 
+### Photos
+
+![MP3C64](https://raw.githubusercontent.com/shazz/Reparations-de-Commodore/master/docs/MP32C64-0.jpg)
+![MP3C64](https://raw.githubusercontent.com/shazz/Reparations-de-Commodore/master/docs/MP32C64-1.jpg)
+![MP3C64](https://raw.githubusercontent.com/shazz/Reparations-de-Commodore/master/docs/MP32C64-2.jpg)
+
 #### Configuration
 
 - Mettre l'interrupteur MP32C64 en position basse (lecture auto).
