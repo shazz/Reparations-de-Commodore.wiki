@@ -17,6 +17,7 @@ Pour nous contacter, merci d'utiliser les [Issues](https://github.com/shazz/Repa
 * [Schémas électroniques](https://github.com/shazz/Reparations-de-Commodore/wiki/Schemas)
 * [Liens](https://github.com/shazz/Reparations-de-Commodore/wiki/Ressources)
 * [Création de cartouches de debug](https://github.com/shazz/Reparations-de-Commodore/wiki/Cartouches)
+* [Emulation de cassettes](https://github.com/shazz/Reparations-de-Commodore/wiki/Emuler-une-cassette-avec-le-MP32C64)
 
 #### Machines 
 
