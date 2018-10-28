@@ -26,12 +26,12 @@
 
 #### Test
 
-1. Sur le C64 taper LOAD (ou faire SHIFT+RUN/STOP).
-2. Le message "PRESS PLAY ON TAPE" ne doit pas apparaître mais directement l’écran bleu de recherche de porteuse.
+1. Sur le C64 taper `LOAD` (ou faire `SHIFT+RUN/STOP`).
+2. Le message `PRESS PLAY ON TAPE` ne doit pas apparaître (si l'interrupteur est en positon basse, sinon, appuyer dessus) mais directement l’écran bleu de recherche de porteuse.
 3. Lancer la lecture du MP3 sur le lecteur audio.
-3. Au bout de 10s le message FOUND suivi du titre doit apparaître.
+3. Au bout de 10s le message `FOUND` suivi du titre doit apparaître.
    - Si aucun titre n'est trouvé, réessayer en augmentant/diminuant le volume.
    - Si le titre a certains caractères corrompus, réessayer en augmentant/diminuant le volume.
-   - Si le titre est illisible ou le message MEMORY ERROR apparaît, modifier le jumper en position INVERSÉ et réessayer.
-4. Une fois le (bon) titre trouvé, appuyer rapidement sur la touche C= (Commodore).
+   - Si le titre est illisible ou le message `MEMORY ERROR` apparaît, modifier le jumper en position INVERSÉ et réessayer.
+4. Une fois le (bon) titre trouvé, appuyer rapidement sur la touche `C=` (Commodore).
 5. Le logiciel doit maintenant se charger.
