@@ -54,14 +54,14 @@ Note: La commande AT&P1E1 met le terminal en mode PETSCII et active l'écho loca
 #### Commandes utiles
 
  - `at&h` : afficher toutes les commandes (très long!)
- - 'at&p1e1' : activer le mode PETSCII et écho local
- - 'atb9600' : passer immédiatement le baudrate à 9600bps (ensuite il faut modifier les settings pour passer rester compatible)
- - 'ati4' : afficher la version du firmware
- - 'ati2' : afficher l'adresse IP
- - 'ati6' : afficher l'adresse MAC
- - 'atd"ip:port"' : lancer une session de streaming, genre avec un BBS
- - 'at&s"40=[HOSTNAME]" : Change le hostname du modem
- - 'atw' : liste les hotspots Wifi
+ - `at&p1e1` : activer le mode PETSCII et écho local
+ - `atb9600` : passer immédiatement le baudrate à 9600bps (ensuite il faut modifier les settings pour passer rester compatible)
+ - `ati4` : afficher la version du firmware
+ - `ati2` : afficher l'adresse IP
+ - `ati6` : afficher l'adresse MAC
+ - `atd"ip:port"` : lancer une session de streaming, genre avec un BBS
+ - `at&s"40=[HOSTNAME]"` : Change le hostname du modem
+ - `atw` : liste les hotspots Wifi
 
 #### Mettre à jour le firmware
  
