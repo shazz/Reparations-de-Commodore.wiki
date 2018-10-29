@@ -18,6 +18,7 @@ Pour nous contacter, merci d'utiliser les [Issues](https://github.com/shazz/Repa
 * [Liens](https://github.com/shazz/Reparations-de-Commodore/wiki/Ressources)
 * [Création de cartouches de debug](https://github.com/shazz/Reparations-de-Commodore/wiki/Cartouches)
 * [Emulation de cassettes](https://github.com/shazz/Reparations-de-Commodore/wiki/Emuler-une-cassette-avec-le-MP32C64)
+* [Accéder à internet](https://github.com/shazz/Reparations-de-Commodore/wiki/Acc%C3%A9der-%C3%A0-Internet--avec-la-carte-C64Net-WiFi)
 
 #### Machines 
 
