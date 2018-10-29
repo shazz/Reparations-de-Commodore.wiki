@@ -8,8 +8,8 @@
 
 #### Photos
 
-![]()
-![]()
+![C64Net Wifi](https://raw.githubusercontent.com/shazz/Reparations-de-Commodore/master/docs/c64net-0.jpg)
+![C64Net Wifi](https://raw.githubusercontent.com/shazz/Reparations-de-Commodore/master/docs/c64net-1.jpg)
 
 #### Configuration
 
@@ -44,8 +44,24 @@ Note: La commande AT&P1E1 met le terminal en mode PETSCII et active l'écho loca
     - Taper une commande AT ou `at&h` pour avoir de l'aide
 
 - via le terminal `CCGS 2017 v6` ([téléchargement](https://csdb.dk/release/index.php?id=156523))
+    - Charger le programme avec `LOAD"CCGS 2017 v6.PRG",8' puis 'RUN'
+    - Enter dans les paramètres avec '(F7)'
+    - Sélectionner le baudrate `2400`
+    - taper `RETURN` pour enter en mode terminal
+    - Initialiser la communication, taper en aveugle `at&p1e1`
+    - Taper une commande AT ou `at&h` pour avoir de l'aide
 
+#### Commandes utiles
 
+ - `at&h` : afficher toutes les commandes (très long!)
+ - 'at&p1e1' : activer le mode PETSCII et écho local
+ - 'atb9600' : passer immédiatement le baudrate à 9600bps (ensuite il faut modifier les settings pour passer rester compatible)
+ - 'ati4' : afficher la version du firmware
+ - 'ati2' : afficher l'adresse IP
+ - 'ati6' : afficher l'adresse MAC
+ - 'atd"ip:port"' : lancer une session de streaming, genre avec un BBS
+ - 'at&s"40=[HOSTNAME]" : Change le hostname du modem
+ - 'atw' : liste les hotspots Wifi
 
 #### Mettre à jour le firmware
  
