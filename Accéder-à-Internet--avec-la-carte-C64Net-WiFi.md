@@ -43,7 +43,7 @@ Note: La commande AT&P1E1 met le terminal en mode PETSCII et active l'écho loca
     - Initialiser la communication, taper en aveugle `at&p1e1`
     - Taper une commande AT ou `at&h` pour avoir de l'aide
 
-- via le terminal `CCGS 2017 v6`
+- via le terminal `CCGS 2017 v6` ([téléchargement](https://csdb.dk/release/index.php?id=156523))
 
 
 
