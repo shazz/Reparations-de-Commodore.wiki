@@ -17,3 +17,5 @@ Dans la plupart des cas, la commande `LOAD “*”,8,1` suffit. Sinon essayer `L
 To load a tape, simply insert the tape, rewind it, then type `LOAD` and hit return, or hit the shift-Run/Stop key combination.
 
 If a tape has more than one game on it, rewind it, type `LOAD “7”,1` and hit return. As the computer finds files, it will print the names. To load a specific title, type `LOAD “filename”,1` and hit return, then type `RUN`.
+
+Source: [Commandes usuelles](https://dfarq.homeip.net/commodore-64-commands/)
