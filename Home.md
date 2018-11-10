@@ -21,6 +21,7 @@ Pour nous contacter, merci d'utiliser les [Issues](https://github.com/shazz/Repa
 * [Accéder à internet](https://github.com/shazz/Reparations-de-Commodore/wiki/Acc%C3%A9der-%C3%A0-Internet--avec-la-carte-C64Net-WiFi)
 * [Disquettes et Cassettes](https://github.com/shazz/Reparations-de-Commodore/wiki/Disquettes-et-Cassettes-en-BASIC)
 * [ROMs faites maison](https://github.com/shazz/Reparations-de-Commodore/wiki/Reflasher-les-ROMs-du-C64)
+* [SD2IEC](https://github.com/shazz/Reparations-de-Commodore/wiki/SD2IEC)
 
 #### Machines 
 
