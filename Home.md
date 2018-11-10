@@ -35,6 +35,7 @@ Pour nous contacter, merci d'utiliser les [Issues](https://github.com/shazz/Repa
   * [P5163752](https://github.com/shazz/Reparations-de-Commodore/wiki/P5163752)
   * [P5207404 (@BigTrauma)](https://github.com/shazz/Reparations-de-Commodore/wiki/P5207404)
   * [P5745036](https://github.com/shazz/Reparations-de-Commodore/wiki/P5745036)
+  * [P2455812](https://github.com/shazz/Reparations-de-Commodore/wiki/P2455812)
 
 * C64C (Short Boards)
   * [CA1445366](https://github.com/shazz/Reparations-de-Commodore/wiki/CA1445366)
