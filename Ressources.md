@@ -14,14 +14,6 @@
 * [C64 Fixer](https://portcommodore.com/dokuwiki/doku.php?id=larry:comp:commodore:commodore_64_fixer)
 * [Détail des RAMs](https://www.c64-wiki.com/wiki/RAM)
 
-## Blogs de réparation
-
-* [Nightfall](http://www.nightfallcrew.com/13/02/2015/15-x-commodore-64-repair/)
-* [Bad Sector](https://twitter.com/search?f=tweets&q=%40badsector%20%40c64&src=typd*)
-* [Retro64](http://retro64.altervista.org/blog/commodore-64-repair-a-quick-guide-on-the-steps-required-to-fix-it/)
-* [thefuturewas8bit](https://www.thefuturewas8bit.com/index.php/64-repair)
-* [breadbox64](http://www.breadbox64.com/c64-repair-logs/)
-
 ## Les PCBs
 
 * "Disjoncteur" pour alims Commodore: [OpenC64Saver](https://github.com/SukkoPera/OpenC64Saver)
@@ -30,3 +22,12 @@
 * Adaptateur EEPROM pour [ROM](https://github.com/shazz/Reparations-de-Commodore/wiki/Reflasher-les-ROMs-du-C64): [Open2327RomAdapter](https://github.com/SukkoPera/Open2327RomAdapter)
 * Cartouche 4*16K: [OpenC64Cart16K](https://github.com/SukkoPera/OpenC64Cart16K)
 * Cartouche 8*8K: [OpenC64Cart](https://github.com/SukkoPera/OpenC64Cart)
+
+## Blogs de réparation
+
+* [Nightfall](http://www.nightfallcrew.com/13/02/2015/15-x-commodore-64-repair/)
+* [Bad Sector](https://twitter.com/search?f=tweets&q=%40badsector%20%40c64&src=typd*)
+* [Retro64](http://retro64.altervista.org/blog/commodore-64-repair-a-quick-guide-on-the-steps-required-to-fix-it/)
+* [thefuturewas8bit](https://www.thefuturewas8bit.com/index.php/64-repair)
+* [breadbox64](http://www.breadbox64.com/c64-repair-logs/)
+
