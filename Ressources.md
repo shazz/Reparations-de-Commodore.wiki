@@ -20,3 +20,12 @@
 https://twitter.com/search?f=tweets&q=%40badsector%20%40c64&src=typd* http://retro64.altervista.org/blog/commodore-64-repair-a-quick-guide-on-the-steps-required-to-fix-it/
 * https://www.thefuturewas8bit.com/index.php/64-repair
 * http://www.breadbox64.com/c64-repair-logs/
+
+## Les PCBs
+
+* "Disjoncteur" pour alims Commodore [OpenC64Saver](https://github.com/SukkoPera/OpenC64Saver)
+* Cartouche pour Commodore 4/Plus [OepnC16Cart](https://github.com/SukkoPera/OpenC16Cart)
+* Correction de la sortie composite pour LCD [Lumafix](https://github.com/tebl/C64-Lumafix)
+* Adaptateur EEPROM pour ROM [Open2327RomAdapter](https://github.com/SukkoPera/Open2327RomAdapter)
+* Cartouche 4*16K [OpenC64Cart16K](https://github.com/SukkoPera/OpenC64Cart16K)
+* Cartouche 8*8K [OpenC64Cart](https://github.com/SukkoPera/OpenC64Cart)
