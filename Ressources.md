@@ -17,7 +17,7 @@
 ## Les PCBs / DoItYourself
 
 * "Disjoncteur" pour alims Commodore: [OpenC64Saver](https://github.com/SukkoPera/OpenC64Saver)
-* Cartouche pour Commodore 4/Plus/16: [OepnC16Cart](https://github.com/SukkoPera/OpenC16Cart)
+* Cartouche pour Commodore 4/Plus/16: [OpenC16Cart](https://github.com/SukkoPera/OpenC16Cart)
 * Correction de la sortie composite pour LCD: [Lumafix](https://github.com/tebl/C64-Lumafix)
 * Adaptateur EEPROM pour [ROM](https://github.com/shazz/Reparations-de-Commodore/wiki/Reflasher-les-ROMs-du-C64): [Open2327RomAdapter](https://github.com/SukkoPera/Open2327RomAdapter)
 * Cartouche 4*16K: [OpenC64Cart16K](https://github.com/SukkoPera/OpenC64Cart16K)
