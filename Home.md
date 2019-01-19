@@ -56,3 +56,8 @@ Pour nous contacter, merci d'utiliser les [Issues](https://github.com/shazz/Repa
   * [CIA]()
   * [RAM 8K]()
   * [Color RAM]()
+
+#### Clones
+
+  * [DTV](https://github.com/shazz/Reparations-de-Commodore/wiki/DTV)
+  * [MiSTer](https://github.com/shazz/Reparations-de-Commodore/wiki/MiSTer)
