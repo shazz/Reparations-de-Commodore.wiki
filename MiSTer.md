@@ -28,29 +28,36 @@ Dependant du format de l'image, les commandes diffèrent:
 
  * TRD is TR-DOS image used with Beta Disk Interface (BDI). 
 
-To use TR-DOS you need to choose TRD image in OSD first. In 128K mode use menu to enter TR-DOS. In 48K mode use command RANDOMIZE USR 15616 to enter TR-DOS. In +3 mode, enter to 48K mode from the +3 BASIC via the USR0 command, then issue RANDOMIZE USR 15616. Use command RETURN to leave TR-DOS.
+To use TR-DOS you need to choose `TRD` image in OSD first. 
+   
+   * In 128K mode use `menu` to enter TR-DOS. 
+   * In 48K mode use command `RANDOMIZE USR 15616` to enter TR-DOS. 
+   * In +3 mode, enter to 48K mode from the +3 BASIC via the `USR0` command, then issue `RANDOMIZE USR 15616`. 
+   * Use command `RETURN` to leave TR-DOS.
 
- * IMG is G+DOS image used with +D Disk interface. 
+ * `IMG` is G+DOS image used with +D Disk interface. 
 
 Although it's fully supported, i couldn't find any games on such disks. The main purpose of these images is to use snapshot function of +D and Multiface.
 
- * MGT is G+DOS and MasterDOS (SAM Coupe) image. 
+ * `MGT` is G+DOS and MasterDOS (SAM Coupe) image. 
 
-It's similar to IMG but uses different layout. The main purpose is to transfer data to/from SAM Coupe.
+It's similar to `IMG` but uses different layout. The main purpose is to transfer data to/from SAM Coupe.
 
- * DSK +3 disk format. 
+ * `DSK` +3 disk format. 
 
-In none- +3 modes, +D tries to mount it, however +3 disk images are not compatible with G+DOS. The original +3 disk drive is a single-sided single-destiny drive, but this core supports double-sided double-destiny images, too. An empty DSDD image is great for saving from Multiface. Note: in +3 mode, both the Beta and the +3 disk drive are supported, but only one image can be mounted, so both cannot be used at the same time.
+In none- +3 modes, `+D` tries to mount it, however +3 disk images are not compatible with G+DOS. The original +3 disk drive is a single-sided single-destiny drive, but this core supports double-sided double-destiny images, too. An empty DSDD image is great for saving from Multiface. Note: in +3 mode, both the Beta and the +3 disk drive are supported, but only one image can be mounted, so both cannot be used at the same time.
+
+ * `TAP`
 
 #### ZX81
 
 ##### Commandes utiles
 
-Après avoir selectionner dans le menu un fichier .o (ZX80) ou .p (ZX81), la LED USER doit s'allumer et ensuite:
+Après avoir sélectionner dans le menu un fichier `.o` (ZX80) ou `.p` (ZX81), la LED USER doit s'allumer et ensuite:
 
- * The LOAD command will load it as it would be on a standard tape. 
+ * The `LOAD` command will load it as it would be on a standard tape. 
 
- * Reset (ALT-F11 or the Reset OSD option) closes the .o or .p file.
+ * Reset (`ALT-F11` or the Reset OSD option) closes the `.o` or `.p` file.
 
 #### Apple II
 
