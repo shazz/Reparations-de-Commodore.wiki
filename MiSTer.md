@@ -2,6 +2,12 @@
 
 #### C64
 
+##### Commandes utiles
+
+ * `LOAD"*",8,1` pour charger un image D64
+ * `LOAD"$",8,1` pour charger un PRG
+ * `RUN` pour executer les deux
+
 #### Amstrad CPC
 
 ##### Commandes utiles
@@ -39,6 +45,12 @@ In none- +3 modes, +D tries to mount it, however +3 disk images are not compatib
 #### ZX81
 
 ##### Commandes utiles
+
+Après avoir selectionner dans le menu un fichier .o (ZX80) ou .p (ZX81), la LED USER doit s'allumer et ensuite:
+
+ * The LOAD command will load it as it would be on a standard tape. 
+
+ * Reset (ALT-F11 or the Reset OSD option) closes the .o or .p file.
 
 #### Apple II
 
