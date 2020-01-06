@@ -8,19 +8,23 @@ Pour nous contacter, merci d'utiliser les [Issues](https://github.com/shazz/Repa
 
 #### [Suivi des réparations](https://github.com/shazz/Reparations-de-Commodore/wiki/Suivi-des-r%C3%A9parations)
 
-#### Ressources
+#### Aide au dépannage
 
 * [Pannes possibles par composant](https://github.com/shazz/Reparations-de-Commodore/wiki/Pannes-possibles-par-composant)
 * [Cartouche de diagnostique 781220](https://github.com/shazz/Reparations-de-Commodore/wiki/Carte-de-diagnostique-781220)
 * [Révisions des cartes mères du C64](https://github.com/shazz/Reparations-de-Commodore/wiki/Cartes-M%C3%A8res-du-C64)
 * [Organisation des cartes mères](https://github.com/shazz/Reparations-de-Commodore/wiki/Organisation-des-cartes-m%C3%A8res-des-C64-et-C64C)
 * [Schémas électroniques](https://github.com/shazz/Reparations-de-Commodore/wiki/Schemas)
-* [Liens](https://github.com/shazz/Reparations-de-Commodore/wiki/Ressources)
 * [Création de cartouches de debug](https://github.com/shazz/Reparations-de-Commodore/wiki/Cartouches)
+* [ROMs faites maison](https://github.com/shazz/Reparations-de-Commodore/wiki/Reflasher-les-ROMs-du-C64)
+* [Liens](https://github.com/shazz/Reparations-de-Commodore/wiki/Ressources)
+
+
+#### Divers
+
 * [Emulation de cassettes](https://github.com/shazz/Reparations-de-Commodore/wiki/Emuler-une-cassette-avec-le-MP32C64)
 * [Accéder à internet](https://github.com/shazz/Reparations-de-Commodore/wiki/Acc%C3%A9der-%C3%A0-Internet--avec-la-carte-C64Net-WiFi)
 * [Disquettes et Cassettes](https://github.com/shazz/Reparations-de-Commodore/wiki/Disquettes-et-Cassettes-en-BASIC)
-* [ROMs faites maison](https://github.com/shazz/Reparations-de-Commodore/wiki/Reflasher-les-ROMs-du-C64)
 * [SD2IEC](https://github.com/shazz/Reparations-de-Commodore/wiki/SD2IEC)
 
 #### Machines 
