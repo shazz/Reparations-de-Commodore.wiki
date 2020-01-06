@@ -21,7 +21,7 @@ U18|SID|906112-01 (6581)|SwinSID| |Normal screen. No sound or garbled sound. Mou
 U19|VIC|906109-04 (6567/6569)|| |Blank screen (may be light or dark) with no border. Sometimes will produce garbage or "checkerboard" screen, or screen that lacks contrast. If screen is blank or garbled from bad VIC, "blind" disk commands from keyboard may still work.
 U20|LOGIC/TIMER|556|| |(generates computer and drive reset at powerup). Blank screen. Computer will not reset, or RESTORE doesn't work. If disk drive is held in reset, check buffer transistor Q3 for shorts (later C64 boards only, early boards don't buffer reset line)
 U25|74LS257APC or AN or A but not PC|Logic|| |Blank screen, "garbage" screen or less than 38911 bytes at startup. See U13 Note: MOS77xx series chips have a high failure rate.
-U26|Logic74LS373||| |"Startup screen has normal border, but characters are scrambled."
+U26|Logic|74LS373|| |"Startup screen has normal border, but characters are scrambled."
 U27|Logic|74LS08 (or MOS7712)|| |Normal startup border, but screen full (or nearly) of "garbage" characters.
 U28|Quad bilateral switch|CD4066|| |Normal startup screen. Proportional mouse or graphics tablet doesn't work in one or both control (joystick) ports.
 U29|Logic, Divider|74LS74|| |Startup screen shows normal characters in multicolored "rainbow"
