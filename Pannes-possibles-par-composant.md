@@ -11,7 +11,7 @@ U6|COLOR RAM|2114 SRAM| |DIP24|Startup screen shows flickering characters with s
 U7|MPU|906107-01 (6510)| |DIP40|Blank screen, no border. Cartridge doesn't work.
 U8|LOGIC CHIP|7406| |DIP14|Blank screen. Partial failure: drive access problems: drive resets but "device not present" error.
 U9|RAM CHIPS|generic 4164 DRAM|generic 4164 DRAM|DIP16|Blank screen, no border. Shorted chips will get warmer than the other RAM chips. Partial failure: will sometimes produce "garbage" screen, abnormal number of bytes free or "out of memory" error on startup screen.
-U10|RAM CHIPS|generic 4164 DRAM|generic 4164 DRAM|DIP16| 
+U10|RAM CHIPS|generic 4164 DRAM|generic 4164 DRAM|DIP16|Blank screen, no border. Shorted chips will get warmer than the other RAM chips. Partial failure: will sometimes produce "garbage" screen, abnormal number of bytes free or "out of memory" error on startup screen.
 U11|RAM CHIPS|generic 4164 DRAM|generic 4164 DRAM|DIP16| 
 U12|RAM CHIPS|generic 4164 DRAM|generic 4164 DRAM|DIP16| 
 U13|LOGIC CHIP|74LS257APC or AN or A but not PC (7708)| |DIP20|Blank screen, less than 38911 bytes free at startup or "garbage" screen. See U25  Note: MOS77xx series chips have a high failure rate.
@@ -19,14 +19,14 @@ U14|LOGIC CHIP|74LS258 (7709)| | |Blank screen or "garbage" screen, even with di
 U15|LOGIC CHIP|74LS139|| |Blank screen
 U16|generic CMOS quad bilateral switch|CD4066 | | |Color problems such as random color "checkerboard" pattern on screen or no color. 
 U17|PLA|906114-01|PLAnkton, PLAtinum...| |Blank screen, no border. It can produce colored screen or flashing color garbage instead of startup screen. It can cause intermittant loss of cursor, screen freeze and/or program crashes after warmup and it can put random characters on screen. This chip normally runs hot. It is the most common chip to fail in the C64 because it runs hot normally, like the SID.
-U18|SID|906112-01 (6581)|SwinSID| |"Normal screen. No sound or garbled sound. Mouse or graphics tablet pointer stuck or jitters. If shorted, can cause blank or ""garbage"" screen. NOTE: computer will work without a SID plugged in (unplug to check). This chip normally runs hot. Check also capacitor C13 (open).
-U19|VIC|906109-04 (6567/6569)|| |"Blank screen (may be light or dark) with no border. Sometimes will produce garbage or "checkerboard" screen, or screen that lacks contrast. If screen is blank or garbled from bad VIC, "blind" disk commands from keyboard may still work."
-U20|556 LOGIC/TIMER||| |"(generates computer and drive reset at powerup). Blank screen. Computer will not reset, or RESTORE doesn't work. If disk drive is held in reset, check buffer transistor Q3 for shorts (later C64 boards only, early boards don't buffer reset line)"
-U25|74LS257APC or AN or A but not PC|Logic|| |"Blank screen, "garbage" screen or less than 38911 bytes at startup. See U13 Note: MOS77xx series chips have a high failure rate."
+U18|SID|906112-01 (6581)|SwinSID| |Normal screen. No sound or garbled sound. Mouse or graphics tablet pointer stuck or jitters. If shorted, can cause blank or "garbage" screen. NOTE: computer will work without a SID plugged in (unplug to check). This chip normally runs hot. Check also capacitor C13 (open).
+U19|VIC|906109-04 (6567/6569)|| |Blank screen (may be light or dark) with no border. Sometimes will produce garbage or "checkerboard" screen, or screen that lacks contrast. If screen is blank or garbled from bad VIC, "blind" disk commands from keyboard may still work.
+U20|556 LOGIC/TIMER||| |(generates computer and drive reset at powerup). Blank screen. Computer will not reset, or RESTORE doesn't work. If disk drive is held in reset, check buffer transistor Q3 for shorts (later C64 boards only, early boards don't buffer reset line)
+U25|74LS257APC or AN or A but not PC|Logic|| |Blank screen, "garbage" screen or less than 38911 bytes at startup. See U13 Note: MOS77xx series chips have a high failure rate.
 U26|74LS373|Logic|| |"Startup screen has normal border, but characters are scrambled."
-U27|74LS08 (or MOS7712)|Logic|| |"Normal startup border, but screen full (or nearly) of "garbage" characters."
-U28|CD4066|Quad bilateral switch|| |"Normal startup screen. Proportional mouse or graphics tablet doesn't work in one or both control (joystick) ports."
-U29|74LS74 |Logic, Divider|| |"Startup screen shows normal characters in multicolored "rainbow""
+U27|74LS08 (or MOS7712)|Logic|| |Normal startup border, but screen full (or nearly) of "garbage" characters.
+U28|CD4066|Quad bilateral switch|| |Normal startup screen. Proportional mouse or graphics tablet doesn't work in one or both control (joystick) ports.
+U29|74LS74 |Logic, Divider|| |Startup screen shows normal characters in multicolored "rainbow"
 U30|74LS193|Logic, Counter|| |
-U31|74LS629N or 7701/8701|MAster OSC|| |"Blank white screen, no border. Normal "whine" in nearby AM radio will be missing if the oscillator is not running. Check also VIC U19"
-U32|4044|Logic CMOS|| |"No monitor picture, just diagonal lines on screen."
+U31|74LS629N or 7701/8701|MAster OSC|| |Blank white screen, no border. Normal "whine" in nearby AM radio will be missing if the oscillator is not running. Check also VIC U19
+U32|4044|Logic CMOS|| |No monitor picture, just diagonal lines on screen.
