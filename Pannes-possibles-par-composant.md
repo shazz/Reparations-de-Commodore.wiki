@@ -10,10 +10,8 @@ U5|CHARACTER ROM|901225-01|EPROM 2732 4KB |DIP24|Normal startup border, but "gar
 U6|COLOR RAM|2114 SRAM| |DIP24|Startup screen shows flickering characters with shimmering colors. Check also PLA U17.
 U7|MPU|906107-01 (6510)| |DIP40|Blank screen, no border. Cartridge doesn't work.
 U8|LOGIC CHIP|7406| |DIP14|Blank screen. Partial failure: drive access problems: drive resets but "device not present" error.
-U9|RAM CHIPS|generic 4164 DRAM|generic 4164 DRAM|DIP16|Blank screen, no border. Shorted chips will get warmer than the other RAM chips. Partial failure: will sometimes produce "garbage" screen, abnormal number of bytes free or "out of memory" error on startup screen.
-U10|RAM CHIPS|generic 4164 DRAM|generic 4164 DRAM|DIP16|Blank screen, no border. Shorted chips will get warmer than the other RAM chips. Partial failure: will sometimes produce "garbage" screen, abnormal number of bytes free or "out of memory" error on startup screen.
-U11|RAM CHIPS|generic 4164 DRAM|generic 4164 DRAM|DIP16| 
-U12|RAM CHIPS|generic 4164 DRAM|generic 4164 DRAM|DIP16| 
+U9-U12|RAM CHIPS|generic 4164 DRAM|generic 4164 DRAM|DIP16|Blank screen, no border. Shorted chips will get warmer than the other RAM chips. Partial failure: will sometimes produce "garbage" screen, abnormal number of bytes free or "out of memory" error on startup screen.
+U21-U24|RAM CHIPS|generic 4164 DRAM|generic 4164 DRAM|DIP16|Blank screen, no border. Shorted chips will get warmer than the other RAM chips. Partial failure: will sometimes produce "garbage" screen, abnormal number of bytes free or "out of memory" error on startup screen.
 U13|LOGIC CHIP|74LS257APC or AN or A but not PC (7708)| |DIP20|Blank screen, less than 38911 bytes free at startup or "garbage" screen. See U25  Note: MOS77xx series chips have a high failure rate.
 U14|LOGIC CHIP|74LS258 (7709)| | |Blank screen or "garbage" screen, even with diagnostic cart. If IC is MOS 77xx type, they are a frequent failure item! 
 U15|LOGIC CHIP|74LS139|| |Blank screen
