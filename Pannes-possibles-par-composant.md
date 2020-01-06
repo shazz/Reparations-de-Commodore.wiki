@@ -16,7 +16,7 @@ U11|RAM CHIPS|generic 4164 DRAM|generic 4164 DRAM|DIP16|
 U12|RAM CHIPS|generic 4164 DRAM|generic 4164 DRAM|DIP16| 
 U13|LOGIC CHIP|74LS257APC or AN or A but not PC (7708)| |DIP20|Blank screen, less than 38911 bytes free at startup or "garbage" screen. See U25  Note: MOS77xx series chips have a high failure rate.
 U14|LOGIC CHIP|74LS258 (7709)| | |Blank screen or "garbage" screen, even with diagnostic cart. If IC is MOS 77xx type, they are a frequent failure item! 
-U15|LOGIC CHIP|"74LS139|"| | 
+U15|LOGIC CHIP|74LS139|| |Blank screen
 U16|generic CMOS quad bilateral switch|CD4066 | | |Color problems such as random color "checkerboard" pattern on screen or no color. 
 U17|PLA|906114-01|PLAnkton, PLAtinum...| |Blank screen, no border. It can produce colored screen or flashing color garbage instead of startup screen. It can cause intermittant loss of cursor, screen freeze and/or program crashes after warmup and it can put random characters on screen. This chip normally runs hot. It is the most common chip to fail in the C64 because it runs hot normally, like the SID.
 U18|SID|906112-01 (6581)|SwinSID| |"Normal screen. No sound or garbled sound. Mouse or graphics tablet pointer stuck or jitters. If shorted, can cause blank or ""garbage"" screen. NOTE: computer will work without a SID plugged in (unplug to check). This chip normally runs hot. Check also capacitor C13 (open).
